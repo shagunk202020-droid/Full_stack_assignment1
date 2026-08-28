@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+    <div style="text-align: center;">
+        <h1>TECHFEST 2026</h1>
+        <h3> National College Technology Fest</h3>
+         <a href="#"><h4>Home</h4></a>
+        <a href="#"><h4>About</h4></a>
+        <a href="#"><h4>Events</h4></a>
+        <a href="#"><h4>Schedule</h4></a>
+        <a href="#"><h4>Register</h4></a>
+    </div>
+   <hr> 
+   <h2>About TechFest</h2>
+<p>TechFest 2026 is a two-day technology event where students participate in coding, AI, robotics and other competitions.</p>
+   <table style="border: 0;">
+<tr>
+<td><b>Date</b></td>
+<td>: 15 - 16 September 2026</td>
+</tr>
+<td><b>Venue</b></td>
+<td>: ABC College Auditorium</td>
+</tr>
+<tr>
+<td><b>Organized by</b></td>
+<td>: Department of Computer Science</td>
+</tr>
+</table>
+<h2>Events</h2>
+<ul>
+<li>Coding Challenge</li>
+<li>Hackathon</li>
+<li>AI Quiz</li>
+<li>Robotics</li>
+<li>Web Design Competition</li>
+</ul>
+ 
+<hr>
+<h2>TechFest 2026 Event Schedule</h2>
+ 
+<table style="border: 2px;">
+<tr>
+<th>Time</th>
+<th>Day 1 (15 Sep 2026)</th>
+<th>Day 2 (16 Sep 2026)</th>
+<th>Venue</th>
+</tr>
+<tr>
+<td>09:00 AM</td>
+<td>Inauguration</td>
+<td>Keynote</td>
+<td>Main Hall</td>
+</tr>
+<tr>
+<td>10:00 AM</td>
+<td>Coding Challenge</td>
+<td>Hackathon</td>
+<td>Lab 1</td>
+</tr>
+<tr>
+<td>12:00 PM</td>
+<td>Coding Challenge</td>
+<td>Hackathon</td>
+<td>Lab 1</td>
+</tr>
+<tr>
+<td>01:00 PM</td>
+<td colspan="2" style="text-align: center;">Lunch</td>
+<td>Cafeteria</td>
+</tr>
+<tr>
+<td>02:00 PM</td>
+<td>AI Quiz</td>
+<td>Robotics</td>
+<td>Lab 2</td>
+</tr>
+<tr>
+<td>04:00 PM</td>
+<td>Web Design Competition</td>
+<td>Prize Ceremony</td>
+<td>Main Hall</td>
+</tr>
+</table>
+ 
+<br><br>
+ 
+<h2>Competition Categories</h2>
+ 
+<table  style="border: 2px;">
+<th>Category</th>
+<th>Competition</th>
+<th>Team Size</th>
+</tr>
+<tr>
+<td rowspan="2">Programming</td>
+<td>Coding Challenge</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Hackathon</td>
+<td>2 - 4</td>
+</tr>
+<tr>
+<td>AI &amp; Data</td>
+<td>AI Quiz</td>
+<td>1 - 2</td>
+</tr>
+<tr>
+<td>Hardware</td>
+<td>Robotics</td>
+<td>2 - 4</td>
+</tr>
+</table>
+
+ 
+<hr>
+ 
+<h2>Student Registration Form</h2>
+ 
+<form>
+<table style="border: 2px;">           
+ 
+<tr>
+<td>Full Name *</td>
+<td><input type="text" name="fullname" size="40"></td>
+</tr>
+ 
+<tr>
+<td>Email *</td>
+<td><input type="email" name="email" size="40"></td>
+</tr>
+ 
+<tr>
+<td>Phone *</td>
+<td><input type="text" name="phone" size="40"></td>
+</tr>
+ 
+<tr>
+<td>College</td>
+<td><input type="text" name="college" size="40"></td>
+</tr>
+ 
+<tr>
+<td>Year</td>
+<td>
+<input type="radio" name="year" value="1st Year"> 1st Year
+<input type="radio" name="year" value="2nd Year"> 2nd Year
+<input type="radio" name="year" value="3rd Year"> 3rd Year
+<input type="radio" name="year" value="4th Year"> 4th Year
+</td>
+</tr>
+ 
+<tr>
+<td>Select Competition *</td>
+<td>
+<select name="competition">
+<option>-- Select Competition --</option>
+<option>Coding Challenge</option>
+<option>Hackathon</option>
+<option>AI Quiz</option>
+<option>Robotics</option>
+<option>Web Design Competition</option>
+</select>
+</td>
+</tr>
+ 
+<tr>
+<td>Skills</td>
+<td>
+<input type="checkbox" name="skills" value="HTML"> HTML
+<input type="checkbox" name="skills" value="CSS"> CSS
+<input type="checkbox" name="skills" value="JavaScript"> JavaScript
+<input type="checkbox" name="skills" value="Python"> Python
+<input type="checkbox" name="skills" value="Java"> Java
+<input type="checkbox" name="skills" value="AIML"> AI/ML
+</td>
+</tr>
+ 
+<tr>
+<td>Participation Type</td>
+<td>
+<input type="radio" name="ptype" value="Individual"> Individual
+<input type="radio" name="ptype" value="Team"> Team
+</td>
+</tr>
+ 
+<tr>
+<td>Team Members (if Team)</td>
+<td>
+<input type="text" name="member1" size="12">
+<input type="text" name="member2" size="12">
+<input type="text" name="member3" size="12">
+</td>
+</tr>
+ 
+<tr>
+<td>Address</td>
+<td><textarea name="address" rows="4" cols="35"></textarea></td>
+</tr>
+ 
+<tr>
+<td>Upload Student ID</td>
+<td><input type="file" name="studentid"></td>
+</tr>
+ 
+<tr>
+<td colspan="2" style="text-align: center;">
+<input type="submit" value="Register">
+<input type="reset" value="Reset">
+</td>
+</tr>
+ 
+</table>
+</form>
+<hr>
+
+
+ 
+</body>
+</html>
